@@ -1,0 +1,25 @@
+# Node modules (dependencies)
+node_modules/
+
+# Environment variables (VERY IMPORTANT - contains passwords)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Build folders (if any)
+dist/
+build/
